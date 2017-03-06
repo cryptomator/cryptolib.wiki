@@ -1,6 +1,6 @@
 # Required key length not supported
 
-CryptoLib utilizes the JCE library for certain cryptographic operations. If you're using Oracle Java 7 or 8, there might be a restriction in the maximum allowed key length, that lead to the following exception during the initialization of CryptoLib, as CryptoLib requires keys of a size that exceed these limits.
+CryptoLib utilizes the JCE library for certain cryptographic operations. If you're using Oracle Java 7 or 8, there might be a restriction in the maximum allowed key length, that lead to the following exception during the initialization of CryptoLib, as CryptoLib requires keys of a size that exceed these limits:
 
 ```
 Required key length not supported.
